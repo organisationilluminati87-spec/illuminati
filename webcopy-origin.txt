@@ -1,0 +1,60 @@
+Uri: https://assets.illuminatiofficial.org/wp-content/uploads/2014/03/21224529/illuminati-join-logo.png
+File Name: C:\Downloaded Web Sites\illuminati.am\wp-content\uploads\2014\03\21224529\illuminati-join-logo.png
+Content Type: image/png
+
+Uri: https://c.statcounter.com/10007293/0/7398c001/1/
+File Name: C:\Downloaded Web Sites\illuminati.am\10007293\0\7398c001\1\index.htm
+Content Type: image/gif
+
+Uri: https://files.illuminati.am/wp-content/uploads/2016/03/26192952/illuminati-logo-57.png
+File Name: C:\Downloaded Web Sites\illuminati.am\wp-content\uploads\2016\03\26192952\illuminati-logo-57.png
+Content Type: image/png
+
+Uri: https://files.illuminati.am/wp-content/uploads/2016/03/26192952/illuminati-official-logo.png
+File Name: C:\Downloaded Web Sites\illuminati.am\wp-content\uploads\2016\03\26192952\illuminati-official-logo.png
+Content Type: image/png
+
+Uri: https://files.illuminati.am/wp-content/uploads/2016/03/26192955/illuminati-logo-114.jpg
+File Name: C:\Downloaded Web Sites\illuminati.am\wp-content\uploads\2016\03\26192955\illuminati-logo-114.jpg
+Content Type: image/jpeg
+
+Uri: https://files.illuminati.am/wp-content/uploads/2016/03/26192955/illuminati-logo-144.jpg
+File Name: C:\Downloaded Web Sites\illuminati.am\wp-content\uploads\2016\03\26192955\illuminati-logo-144.jpg
+Content Type: image/jpeg
+
+Uri: https://files.illuminati.am/wp-content/uploads/2016/03/26192955/illuminati-logo-72.jpg
+File Name: C:\Downloaded Web Sites\illuminati.am\wp-content\uploads\2016\03\26192955\illuminati-logo-72.jpg
+Content Type: image/jpeg
+
+Uri: https://files.illuminati.am/wp-content/uploads/2016/04/26233052/favicon.png
+File Name: C:\Downloaded Web Sites\illuminati.am\wp-content\uploads\2016\04\26233052\favicon.png
+Content Type: image/png
+
+Uri: https://fonts.googleapis.com/css?family=Lato:%2C300%2C400%2C700&ver=6.3.7
+File Name: C:\Downloaded Web Sites\illuminati.am\css
+Content Type: text/css
+
+Uri: https://fonts.googleapis.com/css?family=Lato:regular,700
+File Name: C:\Downloaded Web Sites\illuminati.am\css-1
+Content Type: text/css
+
+Uri: https://fonts.gstatic.com/s/lato/v25/S6u9w4BMUTPHh6UVSwiPHA.ttf
+File Name: C:\Downloaded Web Sites\illuminati.am\s\lato\v25\S6u9w4BMUTPHh6UVSwiPHA.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/lato/v25/S6u9w4BMUTPHh7USSwiPHA.ttf
+File Name: C:\Downloaded Web Sites\illuminati.am\s\lato\v25\S6u9w4BMUTPHh7USSwiPHA.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/lato/v25/S6uyw4BMUTPHjx4wWw.ttf
+File Name: C:\Downloaded Web Sites\illuminati.am\s\lato\v25\S6uyw4BMUTPHjx4wWw.ttf
+Content Type: font/ttf
+
+Uri: https://illuminati.am/
+File Name: C:\Downloaded Web Sites\illuminati.am\index.htm
+Content Type: text/html
+
+Uri: https://www.facebook.com/tr?id=1071017149597530&ev=PageView&noscript=1
+File Name: C:\Downloaded Web Sites\illuminati.am\tr
+Content Type: text/plain
+
